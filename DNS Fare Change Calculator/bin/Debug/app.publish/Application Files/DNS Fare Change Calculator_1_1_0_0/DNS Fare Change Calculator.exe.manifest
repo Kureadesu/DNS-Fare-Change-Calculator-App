@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="DNS Fare Change Calculator.exe" version="1.1.0.0" publicKeyToken="e7101490b7e00466" language="neutral" processorArchitecture="msil" type="win32" />
+  <description asmv2:iconFile="favicon.ico" xmlns="urn:schemas-microsoft-com:asm.v1" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="DNS Fare Change Calculator" version="1.0.0.0" publicKeyToken="FFEF2B7B99D948B7" language="neutral" processorArchitecture="msil" />
+    <commandLine file="DNS Fare Change Calculator.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet version="1" class="System.Security.NamedPermissionSet" Name="LocalIntranet" Description="Default rights given to applications on the local intranet" Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!-- UAC Manifest Options
+             If you want to change the Windows User Account Control level replace the 
+             requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+            Specifying requestedExecutionLevel element will disable file and registry virtualization. 
+            Remove this element if your application requires this virtualization for backwards
+            compatibility.
+        -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="DNS Fare Change Calculator.exe" size="69600">
+      <assemblyIdentity name="DNS Fare Change Calculator" version="1.0.0.0" publicKeyToken="FFEF2B7B99D948B7" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>/WphUYItDVseGyrYgBdX1/+VmnNQvML7DVVsURwj9Bs=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="DNS Fare Change Calculator.exe.config" size="189">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>R+Wg8QGvQVHX8T0ta/qbhH1bXkqY0fRnS3wBV3J0bN8=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="favicon.ico" size="15406">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>NBoFuyfTzBSJ6FCBf/xY7fHSFgeyg62YQuzlAVLuBsI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">
+    <application>
+      <!-- A list of the Windows versions that this application has been tested on
+           and is designed to work with. Uncomment the appropriate elements
+           and Windows will automatically select the most compatible environment. -->
+      <!-- Windows Vista -->
+      <!--<supportedOS Id="{e2011457-1546-43c5-a5fe-008deee3d3f0}" />-->
+      <!-- Windows 7 -->
+      <!--<supportedOS Id="{35138b9a-5d96-4fbd-8e2d-a2440225f93a}" />-->
+      <!-- Windows 8 -->
+      <!--<supportedOS Id="{4a2f28e3-53b9-4441-ba9c-d69d4a4a6e38}" />-->
+      <!-- Windows 8.1 -->
+      <!--<supportedOS Id="{1f676c76-80e1-4239-95bb-83d0f6d0da78}" />-->
+      <!-- Windows 10 -->
+      <!--<supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}" />-->
+    </application>
+  </compatibility>
+<publisherIdentity name="CN=DESKTOP-0K2DN2K\Kurea" issuerKeyHash="6a74bbbdda51827305577feeb74292b157137b6c" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>S4UPmveQt3Pks1BiHSL9YwcUbpdaD2eEoUtWV8f/43k=</DigestValue></Reference></SignedInfo><SignatureValue>hqT611Ge7flNCQ6n26DK9kviD+xB/2ZDShsAa+paQ1G8x4SXwElQpJgZNYjFr0aUd61oFqfkh57531aftkTHiCl18JBCftl+jBOZTtbKJzNgYanYokUianALLhZifnZh/JN5IEKZ3CgD09l9IDF+HmTYUjsHjYin/6J5HiwqVa8=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>wLD8W865BSZZZaz8yhiHbEQWSAoVJ8X9q1oV3apB6KZ67opTcZylhsLh03AmGKlLFHFhYGDlZAP6zU3aae0YmKku6IO2wfzlNNTIzuX6zqOXVkd47HFtz4URa7DFL6nYAIh9caZVZF5PSzilx7eRo87Zipkgu3fEImmBghPqwPE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="79e3ffc757564ba184670f5a976e140763fd221d6250b3e473b790f79a0f854b" Description="" Url=""><as:assemblyIdentity name="DNS Fare Change Calculator.exe" version="1.1.0.0" publicKeyToken="e7101490b7e00466" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=DESKTOP-0K2DN2K\Kurea</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>TVY1VCgEfm3wVIFoQecrkXeINtZNvw9ZhGm3blB0CmA=</DigestValue></Reference></SignedInfo><SignatureValue>I96iV2O2zyXU1rOjDpQWISli1x1dxt5+bfnbkwMvgzYr0HU4cJkP0ppnfR01nVZCoxScQC02OgF5u0bTDxpgCLjfWHHc/eKQ/xUnazhfrkYI62DlIkQJGb78jDDkLDGdrRwgPP/2BJP7JPksMPqCXnfTI25GfLpO8u1iyeFig4s=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>wLD8W865BSZZZaz8yhiHbEQWSAoVJ8X9q1oV3apB6KZ67opTcZylhsLh03AmGKlLFHFhYGDlZAP6zU3aae0YmKku6IO2wfzlNNTIzuX6zqOXVkd47HFtz4URa7DFL6nYAIh9caZVZF5PSzilx7eRo87Zipkgu3fEImmBghPqwPE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB7TCCAVagAwIBAgIQGOr0xdh1BZ1OnWkkq+zPkTANBgkqhkiG9w0BAQsFADA1MTMwMQYDVQQDHioARABFAFMASwBUAE8AUAAtADAASwAyAEQATgAyAEsAXABLAHUAcgBlAGEwHhcNMjUxMjA4MDkzNDQ4WhcNMjYxMjA4MTUzNDQ4WjA1MTMwMQYDVQQDHioARABFAFMASwBUAE8AUAAtADAASwAyAEQATgAyAEsAXABLAHUAcgBlAGEwgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBAMCw/FvOuQUmWWWs/MoYh2xEFkgKFSfF/ataFd2qQeimeu6KU3GcpYbC4dNwJhipSxRxYWBg5WQD+s1N2mntGJipLuiDtsH85TTUyM7l+s6jl1ZHeOxxbc+FEWuwxS+p2ACIfXGmVWReT0s4pce3kaPO2YqZILt3xCJpgYIT6sDxAgMBAAEwDQYJKoZIhvcNAQELBQADgYEAT4gvv9pMyNtC5kV+ScF/hogkqGIibkUBafPocqpd5sa9bPDTZHCNu9QOa5FLP9oB7mjXl8YdUehseMEqwkZIdjYli6ClvfikNIJSG6WBrWH63JCExD+iRRgb4bRhbk8pMmvjgTnityfHJKLsfYH7Kx/IoXzndLkNnVQVOIs25rk=</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
